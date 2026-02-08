@@ -1,0 +1,1 @@
+Este repositório foi criado para documentar toda a minha jornada de aprendizado em SQL. Aqui, transformo dados brutos em insights, unindo minha base em Processos Gerenciais com as ferramentas técnicas da Análise de Dados.
